@@ -1,4 +1,10 @@
-node_modules/
-.env
-uploads/
-.DS_Store
+
+PORT=4000
+JWT_SECRET=change-this-to-a-long-random-string
+FAL_KEY=your-fal-ai-key
+ADMIN_EMAIL=you@example.com
+SIGNUP_CREDITS=50
+CORS_ORIGIN=http://localhost:3000
+# fal.ai model IDs - fal.ai/models पर जाँचकर बदलें
+MODEL_TEXT_TO_VIDEO=fal-ai/kling-video/v2.1/master/text-to-video
+MODEL_IMAGE_TO_VIDEO=fal-ai/kling-video/v2.1/master/image-to-video
