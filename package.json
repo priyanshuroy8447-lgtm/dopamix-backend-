@@ -1,17 +1,16 @@
 {
-  "name": "depanix-backend",
-  "version": "latest",
-  "description": "Depanix Professional AI Video Studio",
+  "name": "dopamix-backend",
+  "private": true,
   "main": "server.js",
-  "type": "module",
-  "scripts": {
-    "start": "node server.js"
-  },
+  "scripts": { "start": "node server.js" },
   "dependencies": {
-    "@google/genai": "latest",
+    "bcryptjs": "latest",
+    "better-sqlite3": "latest",
     "cors": "latest",
     "dotenv": "latest",
     "express": "latest",
-    "uuid": "latest"
+    "express-rate-limit": "latest",
+    "helmet": "latest",
+    "jsonwebtoken": "latest"
   }
 }
